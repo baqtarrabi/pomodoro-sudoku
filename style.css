@@ -1,0 +1,137 @@
+body {
+  background: linear-gradient(180deg, #0d0d0d 0%, #111122 100%);
+  font-family: "Poppins", sans-serif;
+  color: #e6e6e6;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+  letter-spacing: 1px;
+}
+
+#time-display, #break-timer {
+  font-size: 5rem;
+  margin: 20px 0;
+  color: #39ff14;
+  text-shadow: 0 0 15px #39ff14;
+}
+
+#mode-label {
+  font-size: 1.5rem;
+  color: #999;
+  margin-top: 10px;
+}
+
+button {
+  background-color: transparent;
+  border: 2px solid #00ffff;
+  color: #00ffff;
+  font-size: 1rem;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-shadow: 0 0 8px #00ffff;
+  box-shadow: 0 0 10px rgba(57, 255, 20, 0.4);
+}
+
+button:hover {
+  background-color: #00ffff;
+  color: #0d0d0d;
+  text-shadow: none;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 0 25px #00ffff;
+}
+
+#progress-container {
+  width: 80%;
+  height: 12px;
+  background-color: #1a1a1a;
+  border: 2px solid #00ffff;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px auto;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+#progress-bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #39ff14, #00ffff);
+  box-shadow: 0 0 20px #00ffff;
+  transition: width 0.3s ease;
+  animation: barPulse 2s infinite;
+}
+
+@keyframes barPulse {
+  0%, 100% { box-shadow: 0 0 10px #00ffff; }
+  50% { box-shadow: 0 0 25px #00ffff; }
+}
+
+#sudoku-board {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  grid-template-rows: repeat(4, 60px);
+  gap: 8px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+#sudoku-board input {
+  width: 60px;
+  height: 60px;
+  text-align: center;
+  font-size: 1.5rem;
+  border: 2px solid #39ff14;
+  border-radius: 6px;
+  background-color: #1a1a1a;
+  color: #e6e6e6;
+  outline: none;
+  box-shadow: 0 0 10px rgba(57, 255, 20, 0.4);
+  transition: 0.2s;
+}
+
+#sudoku-board input:focus {
+  border-color: #00ffff;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
+
+#timer-section, #sudoku-section {
+  width: 100%;
+  max-width: 500px;
+}
+
+#settings-panel {
+  background-color: #1a1a1a;
+  border: 2px solid #00ffff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 15px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 250px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#settings-panel label {
+  display: flex;
+  justify-content: space-between;
+  color: #e6e6e6;
+}
